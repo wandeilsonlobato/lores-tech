@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "lores-site.vercel.app" }], "destination": "https://lorestech.com.br/$1", "permanent": true },
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "www.lorestech.com.br" }], "destination": "https://lorestech.com.br/$1", "permanent": true }
+  ]
+}
